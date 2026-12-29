@@ -1,0 +1,48 @@
+{
+    "summary": {
+        "total_endpoints": 2,
+        "added": 0,
+        "removed": 0,
+        "modified": 2,
+        "breaking_changes": 2
+    },
+    "severity": {
+        "high": 1,
+        "medium": 1,
+        "low": 0
+    },
+    "changes": {
+        "added": [],
+        "removed": [],
+        "modified": [
+            {
+                "path": "/users",
+                "method": "GET"
+            },
+            {
+                "path": "/users",
+                "method": "POST"
+            }
+        ],
+        "breaking": [
+            {
+                "path": "/users",
+                "method": "POST",
+                "change_type": "request_body_property_became_required",
+                "severity": "high",
+                "description": "The request body property 'age' became required.",
+                "property_name": "age"
+            },
+            {
+                "path": "/users",
+                "method": "POST",
+                "change_type": "response_codes_removed",
+                "severity": "medium",
+                "description": "One or more response codes were removed.",
+                "removed_responses": [
+                    "400"
+                ]
+            }
+        ]
+    }
+}
